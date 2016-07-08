@@ -1,3 +1,3 @@
 Welcome to the Hourglass wiki!
 
-![screenshot](Hourglass/img/screenshot.png)
+![screenshot](https://github.com/pemn/Hourglass/img/screenshot.png)
