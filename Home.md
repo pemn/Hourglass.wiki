@@ -1,3 +1,3 @@
 Welcome to the Hourglass wiki!
 
-![screenshot](screenshot.png)
+![screenshot](img/screenshot.png)
